@@ -1,0 +1,349 @@
+/* Import Design Tokens */
+@import './styles/tokens.css';
+
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Fix for white flash on scroll to top */
+  background-color: var(--sl-background);
+  /* Prevent overscroll bounce on iOS */
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: var(--sl-font-family);
+  font-size: var(--sl-font-size-body-large);
+  line-height: 1.5;
+  color: var(--sl-on-background);
+  background: var(--sl-background);
+  min-height: 100vh;
+  /* Fix for white flash on scroll to top */
+  background-attachment: fixed;
+  background-image: linear-gradient(135deg, var(--sl-surface) 0%, var(--sl-surface-container) 50%, var(--sl-surface-container-high) 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Prevent horizontal scroll */
+  overflow-x: hidden;
+}
+
+/* Sports Leagues Typography Classes */
+.sl-display-large {
+  font-size: var(--sl-font-size-display-large);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.sl-display-medium {
+  font-size: var(--sl-font-size-display-medium);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.sl-display-small {
+  font-size: var(--sl-font-size-display-small);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+.sl-headline-large {
+  font-size: var(--sl-font-size-headline-large);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.sl-headline-medium {
+  font-size: var(--sl-font-size-headline-medium);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.sl-headline-small {
+  font-size: var(--sl-font-size-headline-small);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.sl-title-large {
+  font-size: var(--sl-font-size-title-large);
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.sl-title-medium {
+  font-size: var(--sl-font-size-title-medium);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.009375em;
+}
+
+.sl-title-small {
+  font-size: var(--sl-font-size-title-small);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.00625em;
+}
+
+.sl-body-large {
+  font-size: var(--sl-font-size-body-large);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.009375em;
+}
+
+.sl-body-medium {
+  font-size: var(--sl-font-size-body-medium);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.015625em;
+}
+
+.sl-body-small {
+  font-size: var(--sl-font-size-body-small);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.025em;
+}
+
+.sl-label-large {
+  font-size: var(--sl-font-size-label-large);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.00625em;
+}
+
+.sl-label-medium {
+  font-size: var(--sl-font-size-label-medium);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.03125em;
+}
+
+.sl-label-small {
+  font-size: var(--sl-font-size-label-small);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.03125em;
+}
+
+/* Utility classes */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Sports Leagues Focus styles */
+*:focus {
+  outline: 2px solid var(--sl-primary);
+  outline-offset: 2px;
+  border-radius: var(--sl-radius-xs);
+}
+
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--sl-primary);
+  outline-offset: 2px;
+}
+
+/* Button reset with Sports Leagues Design */
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+  border-radius: var(--sl-radius-sm);
+  transition: all var(--sl-transition-fast);
+  position: relative;
+  overflow: hidden;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Input reset with Sports Leagues Design */
+input, select, textarea {
+  font: inherit;
+  color: inherit;
+  border-radius: var(--sl-radius-sm);
+  transition: all var(--sl-transition-fast);
+}
+
+/* Image optimization */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--sl-radius-sm);
+}
+
+/* Modern scrollbar with Sports Leagues Design */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sl-surface-container);
+  border-radius: var(--sl-radius-sm);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sl-outline-variant);
+  border-radius: var(--sl-radius-sm);
+  border: 2px solid var(--sl-surface-container);
+  transition: background var(--sl-transition-fast);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sl-outline);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: var(--sl-primary);
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--sl-surface-container);
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--sl-outline-variant) var(--sl-surface-container);
+}
+
+/* Selection styles with Sports Leagues Design */
+::selection {
+  background: var(--sl-primary-container);
+  color: var(--sl-on-primary-container);
+}
+
+::-moz-selection {
+  background: var(--sl-primary-container);
+  color: var(--sl-on-primary-container);
+}
+
+/* Sports Leagues elevation utilities */
+.sl-elevation-1 {
+  box-shadow: var(--sl-elevation-1);
+}
+
+.sl-elevation-2 {
+  box-shadow: var(--sl-elevation-2);
+}
+
+.sl-elevation-3 {
+  box-shadow: var(--sl-elevation-3);
+}
+
+.sl-elevation-4 {
+  box-shadow: var(--sl-elevation-4);
+}
+
+/* Sports Leagues surface utilities */
+.sl-surface {
+  background-color: var(--sl-surface);
+  color: var(--sl-on-surface);
+}
+
+.sl-surface-container {
+  background-color: var(--sl-surface-container);
+  color: var(--sl-on-surface);
+}
+
+.sl-surface-container-high {
+  background-color: var(--sl-surface-container-high);
+  color: var(--sl-on-surface);
+}
+
+.sl-surface-container-highest {
+  background-color: var(--sl-surface-container-highest);
+  color: var(--sl-on-surface);
+}
+
+/* Sports Leagues state layers */
+.sl-state-layer {
+  position: relative;
+  overflow: hidden;
+}
+
+.sl-state-layer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: currentColor;
+  opacity: 0;
+  transition: opacity var(--sl-transition-fast);
+  pointer-events: none;
+}
+
+.sl-state-layer:hover::before {
+  opacity: 0.08;
+}
+
+.sl-state-layer:focus::before {
+  opacity: 0.12;
+}
+
+.sl-state-layer:active::before {
+  opacity: 0.16;
+}
+
+/* Responsive design utilities */
+@media (max-width: 768px) {
+  :root {
+    --sl-spacing-md: 0.75rem;
+    --sl-spacing-lg: 1rem;
+    --sl-spacing-xl: 1.5rem;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --sl-outline: #ffffff;
+    --sl-outline-variant: #ffffff;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+}

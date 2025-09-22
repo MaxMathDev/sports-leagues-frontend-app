@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Trophy emoji 🏆 -->
+  <!-- Trophy base -->
+  <rect x="10" y="26" width="12" height="3" fill="#FFD700"/>
+  <rect x="9" y="24" width="14" height="2" fill="#FFD700"/>
+  
+  <!-- Trophy cup body -->
+  <rect x="6" y="8" width="20" height="16" rx="2" fill="#FFD700"/>
+  
+  <!-- Trophy handles -->
+  <path d="M6 12 Q4 12 4 18 Q4 24 6 24" fill="none" stroke="#B8860B" stroke-width="1.5"/>
+  <path d="M26 12 Q28 12 28 18 Q28 24 26 24" fill="none" stroke="#B8860B" stroke-width="1.5"/>
+  
+  <!-- Trophy top rim -->
+  <rect x="5" y="6" width="22" height="2" fill="#FFD700"/>
+  
+  <!-- Trophy center highlight -->
+  <rect x="14" y="12" width="4" height="8" fill="#FFF8DC" opacity="0.7"/>
+</svg>

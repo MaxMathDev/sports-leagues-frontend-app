@@ -1,0 +1,33 @@
+{
+  "name": "sports-leagues-frontend",
+  "version": "1.0.0",
+  "description": "Sports Leagues SPA built with Vue.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vue",
+    "sports",
+    "leagues",
+    "spa"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "@vue/tsconfig": "^0.8.1",
+    "axios": "^1.12.2",
+    "pinia": "^3.0.3",
+    "typescript": "^5.9.2",
+    "vite": "^6.3.6",
+    "vue": "^3.4.0",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "vue-tsc": "^3.0.7"
+  }
+}
