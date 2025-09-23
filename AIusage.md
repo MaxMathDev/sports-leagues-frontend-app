@@ -8,6 +8,10 @@ Fixed necessary issues that AI did not fully resolve, such as state reactivity a
 
 For simplicity, I treated all API routes as public, so I did not use an .env file (this also makes installation smoother).
 
+I didn’t add a linter or tests, since setup depends on the project and its specific coding standards. I also didn’t polish code style manually, as the focus here was functionality and meeting task requirements.
+
+For data handling, I cached responses in variables for simplicity. In a real project, different storage options (cookies, localStorage, sessionStorage) could be used depending on the type and lifetime of the data.
+
 For the build, I chose a modern stack of Vue 3, Pinia, and Vite, which should run on Node.js 16+ without issues. The same solution could also be developed with Vue 2, Vuex, and Webpack, though those approaches depend more heavily on the Node.js version.
 
 CSS and Design Notes
